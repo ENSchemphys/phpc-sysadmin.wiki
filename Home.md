@@ -1,3 +1,3 @@
 Welcome to the phpc-sysadmin wiki!
 
-script VASP de Ari
+Look at the PAGES list on the right.
